@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+    <title>Interactive 3D</title>
+    <rect width="36" height="36" rx="9" fill="#253020"/>
+    <g stroke="#e4ed87" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 6l10.5 6v12L18 30 7.5 24V12ZM7.5 12 18 18l10.5-6M18 18v12M12.5 9l10.7 6.2v6"/></g></svg>
